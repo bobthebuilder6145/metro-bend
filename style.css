@@ -6,7 +6,7 @@
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 500 17px/1.65 Quicksand, system-ui, sans-serif; overflow-x: hidden; }
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 code { overflow-wrap: anywhere; }
 a { color: var(--accent); }
 .wrap { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
@@ -56,11 +56,17 @@ h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); margin: 0 0 12px; }
 .steps { counter-reset: s; }
 .steps .card h3::before { counter-increment: s; content: counter(s); display: inline-grid; place-items: center; width: 30px; height: 30px; margin-right: 10px; border-radius: 50%; background: var(--sun); color: #3A3020; font-size: .95rem; }
 
-/* screenshots */
-.shots { display: flex; gap: 18px; overflow-x: auto; padding: 8px 4px 20px; scroll-snap-type: x mandatory; }
-.shots figure { margin: 0; flex: 0 0 210px; scroll-snap-align: start; }
-.shots img { border-radius: 24px; border: 6px solid var(--card); box-shadow: var(--shadow); }
+/* screenshots: 5-up grid on wide screens, swipeable row (no scrollbar) on phones */
+.shots { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; padding: 8px 0 12px; }
+.shots figure { margin: 0; }
+.shots img { width: 100%; aspect-ratio: 9 / 20; object-fit: cover; border-radius: 22px; border: 5px solid var(--card); box-shadow: var(--shadow); transition: transform .3s; }
+.shots img:hover { transform: translateY(-6px) rotate(-1deg); }
 .shots figcaption { text-align: center; color: var(--soft); font-size: .9rem; margin-top: 10px; }
+@media (max-width: 900px) {
+  .shots { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin: 0 -16px; padding: 8px 16px 16px; }
+  .shots::-webkit-scrollbar { display: none; }
+  .shots figure { flex: 0 0 62%; max-width: 240px; scroll-snap-align: center; }
+}
 
 /* faq */
 details { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 20px; margin-bottom: 12px; }
