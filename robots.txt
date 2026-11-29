@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bobthebuilder6145.github.io/metro-bend/sitemap.xml
