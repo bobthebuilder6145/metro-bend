@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metro Bend: Wake the City · Calm Offline Puzzle Game for Android</title>
+<meta name="description" content="Metro Bend is a calm, offline track-rotation puzzle for Android. Turn the tiles, light the route, and wake a sleepy city. Endless levels that adapt to you, no ads, no timers.">
+<meta name="keywords" content="puzzle game, offline puzzle, android puzzle game, relaxing game, logic puzzle, pipe puzzle, track puzzle, cozy game, no ads game">
+<link rel="canonical" href="https://bobthebuilder6145.github.io/metro-bend/">
+<meta name="theme-color" content="#FFFAEB">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Metro Bend">
+<meta property="og:title" content="Metro Bend: Wake the City">
+<meta property="og:description" content="Turn the tracks, light the route, and wake a sleepy city. A calm, endless offline puzzle for Android.">
+<meta property="og:url" content="https://bobthebuilder6145.github.io/metro-bend/">
+<meta property="og:image" content="https://bobthebuilder6145.github.io/metro-bend/img/og-1024x500.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["VideoGame", "MobileApplication"],
+  "name": "Metro Bend: Wake the City",
+  "alternateName": "Metro Bend",
+  "url": "https://bobthebuilder6145.github.io/metro-bend/",
+  "image": "https://bobthebuilder6145.github.io/metro-bend/img/og-1024x500.jpg",
+  "description": "A calm, offline track-rotation puzzle game. Turn tiles to connect the depot to every sleeping station and wake the city. Endless levels that adapt to how you play.",
+  "operatingSystem": "Android 8.0+",
+  "applicationCategory": "GameApplication",
+  "genre": ["Puzzle", "Casual"],
+  "gamePlatform": "Android",
+  "playMode": "SinglePlayer",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "contentRating": "Everyone"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Is Metro Bend free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Metro Bend is free, with no ads and no in-app purchases." } },
+    { "@type": "Question", "name": "Does Metro Bend work offline?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The game never needs an internet connection. It doesn't even request internet access." } },
+    { "@type": "Question", "name": "How many levels are there?", "acceptedAnswer": { "@type": "Answer", "text": "Endless. After the hand-made opening chapters, new levels are generated for you in chapters of five, tuned to how you play." } },
+    { "@type": "Question", "name": "Will I lose my progress if I change phones?", "acceptedAnswer": { "@type": "Answer", "text": "Not if Android backup is on. Your progress is included in your phone's Google backup and restored when you reinstall." } }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/icon-256.png" alt="" width="32" height="32">Metro Bend</a>
+    <nav>
+      <a href="#how">How to play</a>
+      <a href="#features">Features</a>
+      <a href="#faq">FAQ</a>
+      <a href="privacy/">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Turn the tracks.<br><span>Wake the city.</span></h1>
+        <p class="lead">A calm, offline puzzle for Android. Rotate tiles, follow the light, and bring a sleepy city back to life, one station at a time.</p>
+        <div class="cta">
+          <span class="btn primary" aria-label="Coming soon to Google Play">▶ Coming soon to Google Play</span>
+          <a class="btn ghost" href="#how">See how it plays</a>
+        </div>
+        <p class="note">Free · No ads · No timers · Plays fully offline</p>
+      </div>
+      <div class="board" aria-hidden="true">
+        <!-- each tile: a straight or a bend in warm gold -->
+        <div class="tile"><svg viewBox="0 0 100 100"><path d="M50 100 A50 50 0 0 1 100 50" fill="none" stroke="#F2B200" stroke-width="12" stroke-linecap="round"/></svg></div>
+        <div class="tile"><svg viewBox="0 0 100 100"><path d="M0 50 H100" fill="none" stroke="#E5A600" stroke-width="12"/></svg></div>
+        <div class="tile"><svg viewBox="0 0 100 100"><path d="M0 50 A50 50 0 0 1 50 100" fill="none" stroke="#D9B45A" stroke-width="12" stroke-linecap="round"/></svg></div>
+        <div class="tile"><svg viewBox="0 0 100 100"><path d="M50 0 V100" fill="none" stroke="#F2B200" stroke-width="12"/></svg></div>
+        <div class="tile"><svg viewBox="0 0 100 100"><path d="M50 0 V100 M0 50 H100" fill="none" stroke="#E5A600" stroke-width="12"/><circle cx="50" cy="50" r="10" fill="#B98300"/></svg></div>
+        <div class="tile"><svg viewBox="0 0 100 100"><path d="M50 0 V100" fill="none" stroke="#E8CF8E" stroke-width="12"/></svg></div>
+        <div class="tile"><svg viewBox="0 0 100 100"><path d="M50 0 A50 50 0 0 0 100 50" fill="none" stroke="#F2B200" stroke-width="12" stroke-linecap="round"/></svg></div>
+        <div class="tile"><svg viewBox="0 0 100 100"><path d="M0 50 H100" fill="none" stroke="#E5A600" stroke-width="12"/></svg></div>
+        <div class="tile"><svg viewBox="0 0 100 100"><path d="M0 50 A50 50 0 0 0 50 0" fill="none" stroke="#B98300" stroke-width="12" stroke-linecap="round"/><circle cx="50" cy="50" r="14" fill="#FFD35A"/></svg></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <h2>How to play</h2>
+      <p class="sub">One simple rule, endless little "aha" moments.</p>
+      <div class="grid3 steps">
+        <div class="card"><h3>Tap to turn</h3><p>Each tap turns a track tile a quarter turn. Straights, bends, and junctions all fit together.</p></div>
+        <div class="card"><h3>Follow the light</h3><p>Light flows from the depot along every connected track, and fades where the route breaks. You always see how far you've got.</p></div>
+        <div class="card"><h3>Wake the station</h3><p>Connect every sleeping station and the street wakes in warm morning gold. Confetti, XP, on to the next one.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" aria-label="Screenshots">
+    <div class="wrap">
+      <h2>A city that comes alive</h2>
+      <p class="sub">Soft 3D tiles that tilt, glow, and jiggle along the live route.</p>
+      <div class="shots">
+        <figure><img src="img/01-home.webp" width="540" height="1200" loading="lazy" alt="Metro Bend home screen with a Continue button"><figcaption>Pick up where you left off</figcaption></figure>
+        <figure><img src="img/02-board.webp" width="540" height="1200" loading="lazy" alt="A puzzle board of track tiles with the route partly lit"><figcaption>Turn the tiles</figcaption></figure>
+        <figure><img src="img/03-connect.webp" width="540" height="1200" loading="lazy" alt="Light flowing through connected tracks to a station"><figcaption>Follow the light</figcaption></figure>
+        <figure><img src="img/04-win.webp" width="540" height="1200" loading="lazy" alt="Win card with stars, XP, and confetti"><figcaption>Wake the city</figcaption></figure>
+        <figure><img src="img/05-levels.webp" width="540" height="1200" loading="lazy" alt="Chapters of five levels each"><figcaption>Endless chapters</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <h2>Made for a calm few minutes</h2>
+      <p class="sub">No pressure, no paywalls, nothing to lose.</p>
+      <div class="grid3">
+        <div class="card"><div class="emoji">🌅</div><h3>Calm by design</h3><p>No timers, no lives, no losing. Undo and reset whenever you like.</p></div>
+        <div class="card"><div class="emoji">♾️</div><h3>Endless chapters</h3><p>Hand-made opening levels, then fresh streets built for you in chapters of five.</p></div>
+        <div class="card"><div class="emoji">🧠</div><h3>Adapts to you</h3><p>Every five levels the game tunes the next ones to how you play.</p></div>
+        <div class="card"><div class="emoji">⭐</div><h3>Stars and ranks</h3><p>Earn XP and climb from Night Watch to City Dawnbringer.</p></div>
+        <div class="card"><div class="emoji">✈️</div><h3>Fully offline</h3><p>Play on a plane, a train, anywhere. No internet needed, ever.</p></div>
+        <div class="card"><div class="emoji">🔒</div><h3>Private</h3><p>No ads, no tracking, no accounts. <a href="privacy/">Read the privacy policy</a>.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <h2>FAQ</h2>
+      <details><summary>Is Metro Bend free?</summary><p>Yes. Metro Bend is free, with no ads and no in-app purchases.</p></details>
+      <details><summary>Does it work offline?</summary><p>Yes. The game never needs an internet connection. It doesn't even request internet access.</p></details>
+      <details><summary>How many levels are there?</summary><p>Endless. After the hand-made opening chapters, new levels are generated for you in chapters of five, tuned to how you play.</p></details>
+      <details><summary>Will I lose my progress if I change phones?</summary><p>Not if Android backup is on. Your progress is included in your phone's Google backup and restored when you reinstall.</p></details>
+      <details><summary>Which phones does it run on?</summary><p>Android 8.0 or newer.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 Metro Bend</span>
+    <span><a href="privacy/">Privacy policy</a><a href="mailto:bobthebuilder6145@gmail.com">Contact</a></span>
+  </div>
+</footer>
+</body>
+</html>
